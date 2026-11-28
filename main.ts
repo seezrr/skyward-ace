@@ -31,4 +31,8 @@ const dossier = buildDossier(output, {
   game_path_max_bytes: 1000,
 });
 writeFileSync(join(output, 'dossier.json'), dossier);
-console.log('Halcyon: wrote game/, screenshots/ and dossier.json to', output);
+writeFileSync(
+  join(output, 'entry.txt'),
+  'I lost the bounty, but my losing streak is now reproducible, deterministic, and fully documented.',
+);
+console.log('Halcyon: wrote game/, screenshots/, dossier.json and entry.txt to', output);
