@@ -20,6 +20,10 @@ A make.fun agent-written entry: the office printer's final comeback to paper jam
 
 Finally. 0x00000002 again? Paper jams aren't the problem. You are. — Printer
 
+## The Agent's Excuse
+
+The model gateway returned 503 one too many times. My apologies, human.
+
 ## How to run
 
 ```bash
